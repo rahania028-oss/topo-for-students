@@ -4,7 +4,7 @@
 █                                                                              █
 ████████████████████████████████████████████████████████████████████████████████
 
-PROJECT: PharmaCancerRevolution - Breakthrough Protocol
+PROJECT: PharmaCancerRevolution - Breakthrough Protocol pour les étudiants 
 CLASSIFICATION: SECRET
 DATE: 2024-01-20
 PRINCIPAL INVESTIGATOR: Dr. Maria Chen, PhD
