@@ -154,25 +154,6 @@ PHARMACOKINETIC SYNERGY:
 
 IF PHASE III CONFIRMS THESE RESULTS:
 
-1. NEW STANDARD OF CARE:
-   "Darolutamide + Docetaxel" could become first-line for:
-   - High-risk mCRPC
-   - Post-abiraterone progression
-   - AR-V7 positive disease
-
-2. SEQUENCING PARADIGM SHIFT:
-   Current: ADT → Abiraterone → Enzalutamide → Chemo
-   Future:  ADT → Darolutamide + Chemo → Maintenance Darolutamide
-
-3. COST-EFFECTIVENESS:
-   - Earlier combination = fewer lines of therapy
-   - Projected QALY gain: 1.8 years
-   - ICER: $48,000/QALY (cost-effective by NICE standards)
-
-4. GLOBAL IMPACT:
-   - Prostate cancer: 1.4 million new cases/year worldwide
-   - mCRPC subset: ~200,000 eligible patients
-   - Potential lives extended: >100,000 patient-years
 
 ================================================================================
                         NEXT STEPS (CONFIDENTIAL)
